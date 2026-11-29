@@ -1,2 +1,3 @@
-rg_name  = "rg-prod-demo-hab86"
+kortnavn = "hab86"
+project  = "iac-prod"
 location = "westeurope"
