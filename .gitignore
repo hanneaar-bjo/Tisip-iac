@@ -53,3 +53,5 @@ terraform.rc
 
 *.tfplan
 crash.log
+
+modules/**/.terraform.lock.hcl
